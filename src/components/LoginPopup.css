@@ -1,0 +1,340 @@
+/* components/LoginPopup.css - Minimalist Version - Modified */
+.login-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  /* Removed animation */
+}
+
+.login-popup {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  width: 90%;
+  max-width: 380px;
+  position: relative;
+  /* Removed animation */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  max-height: 76vh;
+  overflow-y: auto;
+  /* Hide scrollbar */
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE and Edge */
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.login-popup::-webkit-scrollbar {
+  display: none;
+}
+
+.close-btn {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  background: #f8f9ff;
+  border: none;
+  font-size: 1.2rem;
+  color: #666;
+  cursor: pointer;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Removed transition */
+}
+
+.close-btn:hover {
+  background: #eef1ff;
+  color: #1a2980;
+  /* Removed transform */
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 1.25rem;
+}
+
+.login-header h2 {
+  color: #1a2980;
+  margin-bottom: 0.25rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.login-header p {
+  color: #444; /* Darker gray */
+  font-size: 0.8rem;
+  margin: 0;
+  font-weight: 500;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.form-group label {
+  color: #1a2980;
+  font-weight: 700; /* Bolder */
+  font-size: 0.8rem;
+  margin-left: 0.25rem;
+}
+
+.form-group input {
+  padding: 0.7rem 0.9rem;
+  border: 1.5px solid #d0d0d0; /* Darker border */
+  border-radius: 6px;
+  font-size: 0.9rem;
+  /* Removed transition */
+  background: #f8f9ff;
+  color: #333; /* Darker text */
+  font-weight: 500;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #26d0ce;
+  box-shadow: 0 0 0 2px rgba(38, 208, 206, 0.1);
+  background: white;
+}
+
+.form-group input::placeholder {
+  color: #777; /* Darker placeholder */
+  font-weight: 400;
+}
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+  margin-top: -0.5rem;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+  color: #444; /* Darker gray */
+  font-weight: 500;
+}
+
+.checkbox-label input {
+  width: 14px;
+  height: 14px;
+  accent-color: #26d0ce;
+}
+
+.forgot-link {
+  color: #1a2980;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #1a2980 0%, #26d0ce 100%);
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  /* Removed transition */
+  margin-top: 0.25rem;
+}
+
+.submit-btn:hover {
+  /* Removed transform and shadow */
+  background: linear-gradient(135deg, #1a2980 0%, #26d0ce 80%); /* Slightly darker on hover */
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #666; /* Darker gray */
+  font-size: 0.75rem;
+  margin: 0.5rem 0;
+  font-weight: 500;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid #ddd; /* Darker divider */
+}
+
+.divider span {
+  padding: 0 0.5rem;
+}
+
+.social-login {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.social-btn {
+  flex: 1;
+  padding: 0.6rem;
+  border: 1.5px solid #d0d0d0; /* Darker border */
+  border-radius: 6px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  /* Removed transition */
+  color: #333; /* Darker text */
+}
+
+.social-btn:hover {
+  border-color: #26d0ce;
+  background: #f8f9ff;
+}
+
+.social-btn span {
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.switch-form {
+  text-align: center;
+  color: #444; /* Darker gray */
+  font-size: 0.8rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #e0e0e0; /* Darker border */
+  font-weight: 500;
+}
+
+.switch-btn {
+  background: none;
+  border: none;
+  color: #1a2980;
+  font-weight: 700; /* Bolder */
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+  .login-popup {
+    padding: 1.25rem;
+    max-width: 340px;
+  }
+  
+  .social-login {
+    flex-direction: column;
+  }
+}
+
+
+/* =========================================== */
+/* EMERGENCY FIX FOR LOGIN POPUP INPUT DELAY */
+/* =========================================== */
+
+/* Completely isolate login popup from all parent animations 
+.login-popup-overlay,
+.login-popup-overlay * {
+  animation: none !important;
+  animation-delay: 0s !important;
+  animation-duration: 0s !important;
+  transition: none !important;
+  transition-delay: 0s !important;
+  transition-duration: 0s !important;
+  -webkit-animation: none !important;
+  -webkit-animation-delay: 0s !important;
+  -webkit-transition: none !important;
+  -webkit-transition-delay: 0s !important;
+}
+
+/* Force immediate display and prevent any CSS animation interference 
+.login-popup,
+.login-popup *,
+.login-popup input,
+.login-popup button,
+.login-popup label,
+.login-popup .form-group,
+.login-popup .login-form,
+.login-popup .login-header {
+  animation: none !important;
+  animation-delay: 0s !important;
+  animation-duration: 0s !important;
+  transition: none !important;
+  transition-delay: 0s !important;
+  transition-duration: 0s !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  display: block !important;
+  transform: none !important;
+  -webkit-animation: none !important;
+  -webkit-animation-delay: 0s !important;
+  -webkit-transition: none !important;
+  -webkit-transition-delay: 0s !important;
+}
+
+/* Specifically target and disable any staggered animation classes 
+.login-popup .animate-fade-in,
+.login-popup .animate-slide-up,
+.login-popup .animate-card,
+.login-popup .animate-float,
+.login-popup .animate-count,
+.login-popup .scroll-animate,
+.login-popup .section-entrance {
+  animation: none !important;
+  animation-delay: 0s !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* Prevent any animation from parent page affecting the popup 
+body:has(.login-popup-overlay) .login-popup-overlay,
+body:has(.login-popup-overlay) .login-popup,
+body:has(.login-popup-overlay) .login-popup * {
+  animation: none !important;
+  transition: none !important;
+}
+
+/* Nuclear option: disable ALL animations on the entire page when popup is open 
+body.login-popup-active {
+  overflow: hidden;
+}
+
+body.login-popup-active * {
+  animation-play-state: paused !important;
+  transition: none !important;
+/* } */
+
+
+
+
+
+
+
+
+

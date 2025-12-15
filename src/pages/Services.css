@@ -1,0 +1,1202 @@
+/* Animation Keyframes */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.8;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes rotateIn {
+  from {
+    opacity: 0;
+    transform: rotate(-10deg) scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(0) scale(1);
+  }
+}
+
+@keyframes gradientShift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes borderGlow {
+  0%, 100% {
+    border-color: rgba(26, 41, 128, 0.2);
+    box-shadow: 0 0 10px rgba(26, 41, 128, 0.2);
+  }
+  50% {
+    border-color: rgba(38, 208, 206, 0.4);
+    box-shadow: 0 0 20px rgba(38, 208, 206, 0.4);
+  }
+}
+
+@keyframes iconFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(0);
+  }
+  33% {
+    transform: translateY(-5px) rotate(5deg);
+  }
+  66% {
+    transform: translateY(5px) rotate(-5deg);
+  }
+}
+
+/* Services Page Styles with Enhanced Animations */
+.services-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  opacity: 0;
+  animation: fadeInPage 1s ease-out forwards;
+}
+
+@keyframes fadeInPage {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hero Banner */
+.services-hero {
+  margin: 3rem 0 6rem;
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, #1a2980 0%, #26d0ce 100%);
+  border-radius: 30px;
+  color: white;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  animation: scaleIn 1s ease-out 0.2s both;
+  transform-origin: center;
+}
+
+.services-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+  animation: float 20s infinite ease-in-out;
+}
+
+.services-hero::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.05) 50%,
+    transparent 70%
+  );
+  animation: shimmer 8s infinite linear;
+}
+
+.services-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin: 0 auto;
+  animation: slideInUp 1s ease-out 0.5s both;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.services-hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  animation: textReveal 1.2s ease-out 0.7s both;
+  background: linear-gradient(135deg, #fff, rgba(255, 255, 255, 0.8));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  background-size: 200% auto;
+  animation: gradientShift 3s ease infinite, textReveal 1.2s ease-out 0.7s both;
+}
+
+.services-hero p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  margin-bottom: 2rem;
+  animation: fadeIn 1s ease-out 1s both;
+}
+
+/* Main Banking Services */
+.main-services {
+  margin: 6rem 0;
+  opacity: 0;
+  animation: fadeIn 1s ease-out 0.8s forwards;
+}
+
+.services-grid-main {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 3rem;
+  margin-top: 4rem;
+}
+
+.service-card-main {
+  background: white;
+  border-radius: 20px;
+  padding: 3rem 2rem;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+  transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  position: relative;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: cardAppear 0.8s ease-out forwards;
+}
+
+.service-card-main:nth-child(1) { animation-delay: 0.9s; }
+.service-card-main:nth-child(2) { animation-delay: 1.1s; }
+.service-card-main:nth-child(3) { animation-delay: 1.3s; }
+
+@keyframes cardAppear {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.service-card-main::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(45deg, #1a2980, #26d0ce, #1a2980);
+  background-size: 200% 100%;
+  animation: gradientShift 3s ease infinite;
+  transform-origin: left;
+  transition: transform 0.5s ease;
+}
+
+.service-card-main:hover::before {
+  transform: scaleX(1.2);
+}
+
+.service-card-main:hover {
+  transform: translateY(-15px) scale(1.02);
+  box-shadow: 
+    0 25px 60px rgba(0, 0, 0, 0.15),
+    0 0 40px rgba(38, 208, 206, 0.1);
+}
+
+.service-card-main:hover .service-icon-main {
+  transform: scale(1.1) rotateY(180deg);
+  animation: iconFloat 2s infinite ease-in-out;
+}
+
+.service-icon-main {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 2rem;
+  background: linear-gradient(135deg, #f8f9ff 0%, #eef1ff 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  color: #1a2980;
+  transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.service-icon-main::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.6) 50%,
+    transparent 35%
+  );
+  animation: shimmer 4s infinite linear;
+}
+
+.service-card-main h3 {
+  color: #1a2980;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  transition: all 0.3s ease;
+  position: relative;
+  display: inline-block;
+}
+
+.service-card-main:hover h3 {
+  color: #26d0ce;
+  transform: translateY(-3px);
+}
+
+.service-card-main h3::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #26d0ce;
+  transition: width 0.3s ease;
+}
+
+.service-card-main:hover h3::after {
+  width: 100%;
+}
+
+.service-features-list li {
+  padding: 0.5rem 0;
+  color: #444;
+  position: relative;
+  padding-left: 1.5rem;
+  transform: translateX(-10px);
+  opacity: 0;
+  transition: all 0.3s ease;
+}
+
+.service-card-main:hover .service-features-list li {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.service-card-main:hover .service-features-list li:nth-child(1) { transition-delay: 0.1s; }
+.service-card-main:hover .service-features-list li:nth-child(2) { transition-delay: 0.2s; }
+.service-card-main:hover .service-features-list li:nth-child(3) { transition-delay: 0.3s; }
+.service-card-main:hover .service-features-list li:nth-child(4) { transition-delay: 0.4s; }
+.service-card-main:hover .service-features-list li:nth-child(5) { transition-delay: 0.5s; }
+
+/* Digital Banking Suite */
+.digital-suite {
+  margin: 6rem 0;
+  background: #f8f9ff;
+  padding: 4rem 2rem;
+  border-radius: 30px;
+  opacity: 0;
+  animation: slideInLeft 1s ease-out 1.5s forwards;
+  position: relative;
+  overflow: hidden;
+}
+
+.digital-suite::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #1a2980, #26d0ce, #1a2980);
+  background-size: 200% 100%;
+  animation: gradientShift 4s ease infinite;
+}
+
+.digital-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.digital-feature {
+  text-align: center;
+  padding: 2rem;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  transition: all 0.4s ease;
+  opacity: 0;
+  transform: scale(0.9);
+  animation: scaleIn 0.6s ease-out forwards;
+}
+
+.digital-feature:nth-child(1) { animation-delay: 0.01s; }
+.digital-feature:nth-child(2) { animation-delay: 0.01s; }
+.digital-feature:nth-child(3) { animation-delay: 0.01s; }
+.digital-feature:nth-child(4) { animation-delay: 0.01s; }
+
+.digital-feature:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  border: 2px solid transparent;
+  animation: borderGlow 2s infinite;
+}
+
+.digital-feature .security-icon {
+  transition: all 0.4s ease;
+}
+
+.digital-feature:hover .security-icon {
+  transform: scale(1.2) rotate(15deg);
+  background: linear-gradient(135deg, #1a2980 0%, #26d0ce 100%);
+  color: white;
+}
+
+/* Investment Services */
+.investment-services {
+  margin: 6rem 0;
+  opacity: 0;
+  animation: fadeIn 1s ease-out 1.8s forwards;
+}
+
+.investment-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.investment-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.5s ease;
+  opacity: 0;
+  transform: perspective(1000px) rotateY(20deg);
+  animation: cardFlipIn 0.8s ease-out forwards;
+}
+
+.investment-card:nth-child(1) { animation-delay: 1.9s; }
+.investment-card:nth-child(2) { animation-delay: 2.1s; }
+.investment-card:nth-child(3) { animation-delay: 2.3s; }
+
+@keyframes cardFlipIn {
+  to {
+    opacity: 1;
+    transform: perspective(1000px) rotateY(0);
+  }
+}
+
+.investment-card:hover {
+  transform: perspective(1000px) rotateY(5deg) translateY(-10px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+.investment-header {
+  padding: 2rem;
+  background: linear-gradient(135deg, #1a2980 0%, #26d0ce 100%);
+  background-size: 200% 200%;
+  color: white;
+  text-align: center;
+  animation: gradientShift 3s ease infinite;
+  position: relative;
+  overflow: hidden;
+}
+
+.investment-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, 
+    transparent 30%, 
+    rgba(255, 255, 255, 0.1) 50%, 
+    transparent 70%);
+  animation: shimmer 6s infinite linear;
+}
+
+.investment-stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 1.5rem 0;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #f8f9ff 0%, #eef1ff 100%);
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.investment-card:hover .investment-stats {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #eef1ff 0%, #f8f9ff 100%);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.stat-value {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #1a2980;
+  transition: all 0.3s ease;
+}
+
+.investment-card:hover .stat-value {
+  color: #26d0ce;
+  transform: scale(1.1);
+}
+
+/* Business Banking */
+.business-services {
+  margin: 6rem 0;
+  background: linear-gradient(135deg, #1a2980 0%, #26d0ce 100%);
+  background-size: 200% 200%;
+  color: white;
+  padding: 4rem 2rem;
+  border-radius: 30px;
+  animation: gradientShift 4s ease infinite, fadeIn 1s ease-out 2s forwards;
+  opacity: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.business-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.business-item {
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  text-align: center;
+  transition: all 0.4s ease;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: slideUp 0.6s ease-out forwards;
+}
+
+.business-item:nth-child(1) { animation-delay: 2.2s; }
+.business-item:nth-child(2) { animation-delay: 2.4s; }
+.business-item:nth-child(3) { animation-delay: 2.6s; }
+.business-item:nth-child(4) { animation-delay: 2.8s; }
+
+@keyframes slideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.business-item:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.business-item:hover .security-icon {
+  animation: pulse 1s infinite;
+  transform: scale(1.2);
+}
+
+/* Loan Services */
+.loan-services {
+  margin: 6rem 0;
+  opacity: 0;
+  animation: fadeIn 1s ease-out 2.5s forwards;
+}
+
+.loan-comparison {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 3rem;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  animation: tableAppear 0.8s ease-out 2.7s both;
+}
+
+@keyframes tableAppear {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.loan-comparison th {
+  background: linear-gradient(135deg, #1a2980 0%, #26d0ce 100%);
+  color: white;
+  padding: 1.5rem;
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+}
+
+.loan-comparison th::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, 
+    transparent, 
+    rgba(255, 255, 255, 0.2), 
+    transparent);
+  animation: shimmer 3s infinite linear;
+}
+
+.loan-comparison td {
+  padding: 1.2rem 1.5rem;
+  border-bottom: 1px solid #eee;
+  transition: all 0.3s ease;
+}
+
+.loan-comparison tr {
+  transition: all 0.3s ease;
+  animation: rowAppear 0.5s ease-out forwards;
+  opacity: 0;
+}
+
+.loan-comparison tr:nth-child(1) { animation-delay: 2.8s; }
+.loan-comparison tr:nth-child(2) { animation-delay: 2.9s; }
+.loan-comparison tr:nth-child(3) { animation-delay: 3.0s; }
+.loan-comparison tr:nth-child(4) { animation-delay: 3.1s; }
+.loan-comparison tr:nth-child(5) { animation-delay: 3.2s; }
+
+@keyframes rowAppear {
+  to {
+    opacity: 1;
+  }
+}
+
+.loan-comparison tr:hover {
+  background: #f8f9ff;
+  transform: scale(1.01);
+}
+
+.loan-comparison tr:hover td {
+  padding-left: 2rem;
+  color: #1a2980;
+}
+
+.highlight {
+  background: rgba(38, 208, 206, 0.1) !important;
+  animation: highlightPulse 2s infinite;
+}
+
+@keyframes highlightPulse {
+  0%, 100% {
+    background-color: rgba(38, 208, 206, 0.1);
+  }
+  50% {
+    background-color: rgba(38, 208, 206, 0.2);
+  }
+}
+
+/* International Services */
+.international-services {
+  margin: 6rem 0;
+  opacity: 0;
+  animation: fadeIn 1s ease-out 3s forwards;
+}
+
+.world-map {
+  width: 100%;
+  height: 300px;
+  background: linear-gradient(135deg, #eef1ff 0%, #f8f9ff 100%);
+  border-radius: 15px;
+  margin: 2rem 0;
+  position: relative;
+  overflow: hidden;
+  animation: mapAppear 1s ease-out 3.2s both;
+}
+
+@keyframes mapAppear {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.map-point {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: #26d0ce;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  animation: pointPulse 2s infinite;
+  opacity: 0;
+  transform: scale(0);
+}
+
+@keyframes pointPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(38, 208, 206, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(38, 208, 206, 0);
+  }
+}
+
+.map-point:nth-child(1) { 
+  top: 40%; left: 25%; 
+  animation: pointAppear 0.6s ease-out 3.4s forwards, pointPulse 2s infinite 3.4s;
+}
+.map-point:nth-child(2) { 
+  top: 35%; left: 50%; 
+  animation: pointAppear 0.6s ease-out 3.6s forwards, pointPulse 2s infinite 3.6s;
+}
+.map-point:nth-child(3) { 
+  top: 50%; left: 60%; 
+  animation: pointAppear 0.6s ease-out 3.8s forwards, pointPulse 2s infinite 3.8s;
+}
+.map-point:nth-child(4) { 
+  top: 65%; left: 75%; 
+  animation: pointAppear 0.6s ease-out 4.0s forwards, pointPulse 2s infinite 4.0s;
+}
+.map-point:nth-child(5) { 
+  top: 55%; left: 85%; 
+  animation: pointAppear 0.6s ease-out 4.2s forwards, pointPulse 2s infinite 4.2s;
+}
+
+@keyframes pointAppear {
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.map-point:hover {
+  animation: pointHover 0.6s ease-out forwards;
+  z-index: 10;
+}
+
+@keyframes pointHover {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.8);
+  }
+  100% {
+    transform: scale(1.5);
+  }
+}
+
+/* Wealth Management */
+.wealth-management {
+  margin: 6rem 0;
+  background: #f8f9ff;
+  padding: 4rem 2rem;
+  border-radius: 30px;
+  opacity: 0;
+  animation: slideInRight 1s ease-out 3.5s forwards;
+}
+
+.wealth-tiers {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 3rem;
+  flex-wrap: wrap;
+}
+
+.wealth-tier {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 20px;
+  text-align: center;
+  flex: 1;
+  min-width: 250px;
+  max-width: 350px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: tierAppear 0.8s ease-out forwards;
+}
+
+.wealth-tier:nth-child(1) { animation-delay: 3.6s; }
+.wealth-tier:nth-child(2) { animation-delay: 3.8s; }
+.wealth-tier:nth-child(3) { animation-delay: 4.0s; }
+
+@keyframes tierAppear {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.wealth-tier:hover {
+  transform: translateY(-15px) scale(1.03);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+.wealth-tier:hover .tier-name {
+  background: linear-gradient(135deg, #1a2980, #26d0ce);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradientShift 2s ease infinite;
+}
+
+.tier-features li {
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #eee;
+  color: #666;
+  transition: all 0.3s ease;
+  transform: translateX(-10px);
+  opacity: 0.8;
+}
+
+.wealth-tier:hover .tier-features li {
+  transform: translateX(0);
+  opacity: 1;
+  padding-left: 0.5rem;
+}
+
+.wealth-tier:hover .tier-features li:nth-child(1) { transition-delay: 0.1s; }
+.wealth-tier:hover .tier-features li:nth-child(2) { transition-delay: 0.2s; }
+.wealth-tier:hover .tier-features li:nth-child(3) { transition-delay: 0.3s; }
+.wealth-tier:hover .tier-features li:nth-child(4) { transition-delay: 0.4s; }
+
+/* Security & Insurance */
+.security-services {
+  margin: 6rem 0;
+  opacity: 0;
+  animation: fadeIn 1s ease-out 4s forwards;
+}
+
+.security-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.security-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+  opacity: 0;
+  transform: rotateY(90deg);
+  animation: rotateCardIn 0.8s ease-out forwards;
+}
+
+.security-card:nth-child(1) { animation-delay: 4.1s; }
+.security-card:nth-child(2) { animation-delay: 4.3s; }
+.security-card:nth-child(3) { animation-delay: 4.5s; }
+.security-card:nth-child(4) { animation-delay: 4.7s; }
+
+@keyframes rotateCardIn {
+  to {
+    opacity: 1;
+    transform: rotateY(0);
+  }
+}
+
+.security-card:hover {
+  transform: translateY(-10px) rotateY(5deg);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+.security-card:hover .security-icon {
+  animation: iconSpin 1s ease-out;
+  background: linear-gradient(135deg, #1a2980 0%, #26d0ce 100%);
+  color: white;
+}
+
+@keyframes iconSpin {
+  from {
+    transform: rotate(0);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* How to Get Started */
+.get-started {
+  margin: 6rem 0;
+  background: linear-gradient(135deg, #1a2980 0%, #26d0ce 100%);
+  background-size: 200% 200%;
+  color: white;
+  padding: 4rem 2rem;
+  border-radius: 30px;
+  animation: gradientShift 4s ease infinite, fadeIn 1s ease-out 4.5s forwards;
+  opacity: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.get-started::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+  animation: float 15s infinite ease-in-out;
+}
+
+.steps {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 3rem;
+  flex-wrap: wrap;
+  gap: 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.step {
+  flex: 1;
+  min-width: 200px;
+  text-align: center;
+  padding: 2rem;
+  position: relative;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: stepAppear 0.8s ease-out forwards;
+}
+
+.step:nth-child(1) { animation-delay: 4.6s; }
+.step:nth-child(2) { animation-delay: 4.8s; }
+.step:nth-child(3) { animation-delay: 5.0s; }
+.step:nth-child(4) { animation-delay: 5.2s; }
+
+@keyframes stepAppear {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.step-number {
+  width: 50px;
+  height: 50px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0 auto 1.5rem;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.step-number::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg, 
+    transparent 30%, 
+    rgba(255, 255, 255, 0.3) 50%, 
+    transparent 70%);
+  animation: shimmer 3s infinite linear;
+}
+
+.step:hover .step-number {
+  transform: scale(1.2) rotate(15deg);
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Contact CTA */
+.contact-cta {
+  margin: 6rem 0;
+  text-align: center;
+  opacity: 0;
+  animation: fadeIn 1s ease-out 5.5s forwards;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.cta-button {
+  padding: 1rem 2rem;
+  background: white;
+  color: #1a2980;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 600;
+  border: 2px solid transparent;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  min-width: 160px;
+  position: relative;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: buttonAppear 0.8s ease-out forwards;
+}
+
+.cta-button:nth-child(1) { animation-delay: 5.6s; }
+.cta-button:nth-child(2) { animation-delay: 5.8s; }
+.cta-button:nth-child(3) { animation-delay: 6.0s; }
+
+@keyframes buttonAppear {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cta-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, 
+    transparent, 
+    rgba(255, 255, 255, 0.3), 
+    transparent);
+  transition: left 0.7s ease;
+}
+
+.cta-button:hover::before {
+  left: 100%;
+}
+
+.cta-button:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+  border-color: #26d0ce;
+}
+
+.cta-button.primary {
+  background: linear-gradient(135deg, #1a2980 0%, #26d0ce 100%);
+  color: white;
+  border: none;
+  animation: gradientShift 3s ease infinite, buttonAppear 0.8s ease-out forwards;
+}
+
+.cta-button.primary:hover {
+  background: linear-gradient(135deg, #26d0ce 0%, #1a2980 100%);
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 15px 30px rgba(38, 208, 206, 0.3);
+}
+
+/* Scroll Animation Classes */
+.scroll-animate {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.scroll-animate.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Section Entrance Animation */
+.section-entrance {
+  opacity: 0;
+  transform: translateY(50px);
+  animation: sectionEnter 1s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes sectionEnter {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design with Animation Adjustments */
+@media (max-width: 768px) {
+  .services-hero h1 {
+    font-size: 2.5rem;
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+  
+  .services-grid-main {
+    grid-template-columns: 1fr;
+  }
+  
+  .steps {
+    flex-direction: column;
+  }
+  
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .cta-button {
+    width: 100%;
+    max-width: 300px;
+    animation: none !important;
+    opacity: 1;
+    transform: none !important;
+  }
+  
+  /* Disable complex animations on mobile for performance */
+  .service-card-main,
+  .digital-feature,
+  .investment-card,
+  .business-item,
+  .wealth-tier,
+  .security-card,
+  .step {
+    animation: mobileCardAppear 0.6s ease-out forwards !important;
+  }
+  
+  @keyframes mobileCardAppear {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* Loading States */
+.loading-shimmer {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* Hover Enhancement Classes */
+.hover-lift {
+  transition: transform 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-5px);
+}
+
+.hover-glow {
+  transition: box-shadow 0.3s ease;
+}
+
+.hover-glow:hover {
+  box-shadow: 0 10px 25px rgba(38, 208, 206, 0.2);
+}
